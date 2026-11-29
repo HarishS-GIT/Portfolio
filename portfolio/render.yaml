@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: harish-portfolio
+    runtime: static
+    staticPublishPath: .

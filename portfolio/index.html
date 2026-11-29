@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harish S | AI Engineer Portfolio</title>
+<meta name="description" content="Harish S – AI Engineer from Madurai, India. LLMs, LangChain, LangGraph, Machine Learning, Python.">
+<meta property="og:title" content="Harish S | AI Engineer">
+<meta property="og:description" content="AI Engineer building LLM apps, ML models and data products.">
+<meta property="og:image" content="assets/harish-smart.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div class="cursor-glow" id="glow"></div>
+
+<header class="nav">
+  <a href="#home" class="logo">HS<span>.</span></a>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+    <a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact" class="btn-sm">Hire me</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">👋 Hello, I'm</p>
+    <h1>Harish <span class="grad">S</span></h1>
+    <h2 class="typed"><span id="typed"></span><b class="caret"></b></h2>
+    <p class="lead">I build intelligent products with LLMs, LangChain &amp; LangGraph, machine learning models and clean Python backends. Currently a Software Engineer Trainee working on AI/ML solutions.</p>
+    <div class="cta">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="assets/Harish_S_Resume.pdf" class="btn ghost" download>Download Resume ↓</a>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/HarishS-GIT" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/harish-s-b9ab2a252" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:harishmdu17@gmail.com">Email</a>
+    </div>
+    <div class="stats">
+      <div><b data-n="4">0</b><span>AI/Data Projects</span></div>
+      <div><b data-n="94" data-s="%">0</b><span>Fraud Model Accuracy</span></div>
+      <div><b data-n="10000" data-s="+">0</b><span>Records Analysed</span></div>
+    </div>
+  </div>
+  <div class="hero-photo tilt">
+    <div class="ring"></div>
+    <img src="assets/harish-smart.jpg" alt="Harish S">
+    <div class="chip c1">🧠 LLM Apps</div>
+    <div class="chip c2">🐍 Python</div>
+    <div class="chip c3">⚙️ ML / DL</div>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <h3 class="title"><span>01</span> About Me</h3>
+  <div class="about">
+    <div class="about-img tilt"><img src="assets/harish-professional.jpg" alt="Harish S professional photo"></div>
+    <div class="glass about-card">
+      <p>I'm an <b>AI Engineer</b> from <b>Madurai, Tamil Nadu, India</b>, with a B.E. in Computer Science from Sethu Institute of Technology. AI engineers design, train and ship machine-learning models and LLM-powered features, and that's exactly what I enjoy doing.</p>
+      <p>I started in data analytics (Power BI, SQL, DAX) and moved into machine learning, deep learning and generative AI. I've trained students as a Data Science &amp; Analytics trainer at CADD Centre, and I'm now working as a Software Engineer Trainee at Egrove Systems, building AI/ML models and AI engineering solutions.</p>
+      <ul class="facts">
+        <li>📍 Madurai, Tamil Nadu, India</li>
+        <li>💼 Software Engineer Trainee, Egrove Systems</li>
+        <li>🗣️ Tamil (fluent) · English (conversational)</li>
+        <li>🟢 Open to AI / ML engineering opportunities</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="sec">
+  <h3 class="title"><span>02</span> Skills</h3>
+  <div class="grid skills" id="skillGrid"></div>
+</section>
+
+<section id="experience" class="sec">
+  <h3 class="title"><span>03</span> Experience</h3>
+  <div class="timeline">
+    <div class="tl glass tilt">
+      <small>Oct 2026 – Present</small>
+      <h4>IT Trainee (Software Engineer Trainee)</h4><em>Egrove Systems Pvt Ltd · Madurai</em>
+      <p>Developing and implementing AI/ML models and solutions while performing AI engineering tasks.</p>
+    </div>
+    <div class="tl glass tilt">
+      <small>Apr 2026 – Sep 2026</small>
+      <h4>Data Science &amp; Analytics Technical Trainer</h4><em>CADD Centre · Madurai</em>
+      <p>Designed and delivered real-world analytics projects, dashboards and case studies covering data cleaning, transformation, reporting, Python programming and project development.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="sec">
+  <h3 class="title"><span>04</span> Featured Projects</h3>
+  <div class="grid projects" id="projGrid"></div>
+  <a class="more" href="https://github.com/HarishS-GIT?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub →</a>
+</section>
+
+<section id="education" class="sec">
+  <h3 class="title"><span>05</span> Education &amp; Certifications</h3>
+  <div class="grid three">
+    <div class="glass tilt card"><div class="ic">🎓</div><h4>B.E. Computer Science</h4><em>Sethu Institute of Technology, Virudhunagar</em><p>April 2026 · CGPA 82.64%</p></div>
+    <div class="glass tilt card"><div class="ic">☁️</div><h4>Cloud Computing – NPTEL Elite</h4><em>NPTEL (MHRD, Govt. of India)</em><p>Jan–Apr 2025 · Cloud architecture, virtualization, IaaS/PaaS/SaaS, scalability.</p></div>
+    <div class="glass tilt card"><div class="ic">📈</div><h4>Data Science Using Python</h4><em>Innovel Pvt Ltd</em><p>May–Nov 2025 · NumPy, Pandas, Matplotlib, Seaborn, ML model building.</p></div>
+    <div class="glass tilt card"><div class="ic">🏫</div><h4>HSLC – 85.17%</h4><em>Sairam Matric. Hr. Sec. School, Madurai</em><p>2021 – 2022</p></div>
+    <div class="glass tilt card"><div class="ic">📘</div><h4>SSLC – 79.08%</h4><em>Sairam Matric. Hr. Sec. School, Madurai</em><p>2019 – 2020</p></div>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <h3 class="title"><span>06</span> Let's Talk</h3>
+  <div class="contact">
+    <div class="glass info">
+      <h4>Have a project or opportunity?</h4>
+      <p>Send a message and it reaches me instantly on WhatsApp and email.</p>
+      <a href="mailto:harishmdu17@gmail.com">✉️ harishmdu17@gmail.com</a>
+      <a href="https://wa.me/916379308884" target="_blank" rel="noopener">💬 +91 63793 08884</a>
+      <a href="https://www.linkedin.com/in/harish-s-b9ab2a252" target="_blank" rel="noopener">🔗 LinkedIn</a>
+      <a href="https://github.com/HarishS-GIT" target="_blank" rel="noopener">🐙 GitHub</a>
+    </div>
+    <form class="glass form" id="form">
+      <input type="text" name="name" placeholder="Your name" required>
+      <input type="email" name="email" placeholder="Your email" required>
+      <input type="text" name="subject" placeholder="Subject">
+      <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <button class="btn primary" type="submit">Send via WhatsApp &amp; Email</button>
+      <p class="note" id="note"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Harish S · Built with HTML, CSS &amp; Three.js</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
